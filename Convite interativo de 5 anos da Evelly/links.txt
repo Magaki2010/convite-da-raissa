@@ -1,5 +1,0 @@
-https://maps.app.goo.gl/u4u9YMaSAApRpLsc6" target="_blank" rel="noopener" aria-label="Como chegar"
-
-https://api.whatsapp.com/send?phone=5531991928817&amp;text=Ol%C3%A1!%20Estou%20entrando%20em%20contato%20para%20confirmar%20minha%20presen%C3%A7a%20na%20festa" target="_blank" rel="noopener" aria-label="Confirmar presença"
-
-"../presentes.png" target="_blank" rel="noopener" aria-label="Sugestões de presentes"
